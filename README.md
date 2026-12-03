@@ -3,6 +3,18 @@
 Projek Akhir **Pemrograman Web 2 (22TIF0433)**, Universitas Pamulang. Judul nomor 13: *Sistem Reservasi Hotel/Homestay*.
 Dibangun dengan PHP 8.x, Laravel, MySQL/MariaDB, Blade + Tailwind CSS, dan Git.
 
+Repositori GitHub: https://github.com/daffaardinsyah12/morrissey-hotel-residences
+
+## Identitas pembuat
+
+| Keterangan | Isi |
+|---|---|
+| Nama | Daffa Ardinsyah Putra |
+| NIM | 231011400935 |
+| Program studi | S1 Teknik Informatika, Universitas Pamulang |
+| Kelas | 07TPLP023 |
+| Mata kuliah | Pemrograman Web 2 (22TIF0433), dosen pengampu Jaka Sutresna, S.Kom., M.Kom. |
+
 ## Deskripsi
 
 Aplikasi web untuk mengelola reservasi kamar penginapan. Tamu dapat mengecek ketersediaan kamar per tanggal,
